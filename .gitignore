@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+eduagent_frontend_redesign/node_modules/
+eduagent_frontend_redesign/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+backend/.env
+
+# Runtime data
+backend/eduagent.db
+backend/eduagent.db-*
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+backend/generated/*
+!backend/generated/.gitkeep
+backend/wasm_toolchain/.runtime/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
